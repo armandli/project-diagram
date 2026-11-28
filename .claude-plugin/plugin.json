@@ -1,0 +1,6 @@
+{
+  "name": "project-diagram",
+  "version": "0.1.0",
+  "description": "Fullscreen, scrollable, natively drawn architecture diagrams (flowchart, C4, class, sequence) for the current project, with drill-down layers and an Ask box",
+  "author": { "name": "Armand Li" }
+}

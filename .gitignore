@@ -1,0 +1,4 @@
+# derived layout cache written by the mod when viewing this repo
+.claude/project-diagram/layout-cache.json
+# local per-session usage logs
+.claude/token-status/
